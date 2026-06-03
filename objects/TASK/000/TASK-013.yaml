@@ -1,0 +1,16 @@
+id: 019e8e15-d7e3-7da1-a105-afdef4650dae
+spec_id: TASK-013
+title: Colorized terminal output
+description: |-
+  Use the `colored` crate to print the greeting in a distinct color (e.g. green).
+
+  ## Acceptance
+  - Running in a color-capable terminal shows the greeting text in color
+  - When stdout is not a TTY (piped), output is plain text (no ANSI codes)
+status: Approved
+priority: Low
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:16.739785791Z
+modified_at: 2026-06-03T15:24:16.739785791Z
+req_type: Task
