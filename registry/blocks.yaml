@@ -1,0 +1,9 @@
+blocks:
+- node_id: '1'
+  owner: Joe.Mooney@gd-ms.com
+  hostname: spock
+  type_prefix: '*'
+  range_start: 1
+  range_end: 1000
+  next: 1
+  allocated_at: 2026-06-03T15:21:48.115061244Z
