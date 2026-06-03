@@ -1,0 +1,16 @@
+id: 019e8e15-faae-78e2-9f90-030e524cd2ce
+spec_id: TASK-018
+title: GitHub Actions CI workflow
+description: |-
+  Add a `.github/workflows/ci.yml` that runs on every push and PR to main.
+
+  ## Acceptance
+  - Workflow runs: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`
+  - All steps must pass for the workflow to succeed
+status: Approved
+priority: Medium
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:25.646872243Z
+modified_at: 2026-06-03T15:24:25.646872243Z
+req_type: Task
