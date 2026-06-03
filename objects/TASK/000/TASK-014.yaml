@@ -1,0 +1,16 @@
+id: 019e8e15-de4a-7393-b66b-9de4e4aa1e30
+spec_id: TASK-014
+title: Machine-readable JSON output mode via --format json
+description: |-
+  Support `--format json` to emit the greeting as a JSON object rather than plain text.
+
+  ## Acceptance
+  - `cargo run -- --format json` prints `{"greeting":"Hello, world!"}` and exits 0
+  - Default (no `--format`) is unchanged plain-text output
+status: Approved
+priority: Low
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:18.378342906Z
+modified_at: 2026-06-03T15:24:18.378342906Z
+req_type: Task
