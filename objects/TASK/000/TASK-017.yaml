@@ -1,0 +1,16 @@
+id: 019e8e15-f84a-7d63-a1b2-72c034694ee4
+spec_id: TASK-017
+title: Validate that provided name is not empty
+description: |-
+  If `--name` is supplied but the value is an empty string, exit non-zero with a helpful error message.
+
+  ## Acceptance
+  - `cargo run -- --name ""` prints an error to stderr and exits with a non-zero code
+  - A non-empty name works as normal
+status: Approved
+priority: Medium
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:25.034244661Z
+modified_at: 2026-06-03T15:24:25.034244661Z
+req_type: Task
