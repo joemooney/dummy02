@@ -1,0 +1,15 @@
+id: 019e8e15-c9c9-7820-ad2b-c0c610ede700
+spec_id: TASK-011
+title: Add --version flag printing the Cargo package version
+description: |-
+  The binary should support a `--version` flag that prints the version from `Cargo.toml`.
+
+  ## Acceptance
+  - `cargo run -- --version` prints `hello_world 0.1.0` (or current version) and exits 0
+status: Approved
+priority: Low
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:13.129517458Z
+modified_at: 2026-06-03T15:24:13.129517458Z
+req_type: Task
