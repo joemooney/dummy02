@@ -1,0 +1,16 @@
+id: 019e8e15-e7b2-7c80-b204-36b722db2a7a
+spec_id: TASK-015
+title: Unit tests for greeting string construction
+description: |-
+  Add `#[test]` functions covering the greeting logic.
+
+  ## Acceptance
+  - Tests cover: default greeting, named greeting, uppercase variant
+  - `cargo test` passes with no failures
+status: Approved
+priority: High
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:20.786686430Z
+modified_at: 2026-06-03T15:24:20.786686430Z
+req_type: Task
