@@ -1,0 +1,7 @@
+[[nodes]]
+id = "1"
+user_id = 1
+hostname = "spock"
+email = "Joe.Mooney@gd-ms.com"
+clone_path = "/home/joe.mooney/ai/dummy02"
+registered = "2026-06-03T15:21:48.107710427Z"
