@@ -7,7 +7,7 @@ description: |-
   ## Acceptance
   - A `main.rs` (or `src/main.rs` in a Cargo project) prints `Hello, world!` to stdout.
   - `cargo run` (or `rustc` compilation + execution) exits with code 0 and produces the expected output.
-status: Approved
+status: Completed
 priority: Low
 owner: ''
 feature: Uncategorized
