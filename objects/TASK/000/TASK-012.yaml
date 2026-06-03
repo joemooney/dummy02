@@ -1,0 +1,16 @@
+id: 019e8e15-d115-7542-b7eb-053152780dbd
+spec_id: TASK-012
+title: Add --uppercase flag to shout the greeting
+description: |-
+  When `--uppercase` is passed, the greeting is printed in all caps.
+
+  ## Acceptance
+  - `cargo run -- --uppercase` prints `HELLO, WORLD!`
+  - `cargo run -- --name Joe --uppercase` prints `HELLO, JOE!`
+status: Approved
+priority: Low
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:14.997869187Z
+modified_at: 2026-06-03T15:24:14.997869187Z
+req_type: Task
