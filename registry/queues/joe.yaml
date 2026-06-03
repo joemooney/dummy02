@@ -1,0 +1,7 @@
+- user_id: joe
+  requirement_id: 019e8e13-93b7-7642-a077-a9878a7a79ae
+  position: 1000
+  added_by: joe
+  note: Auto-queued by 'aida init' onboarding task (TASK-007)
+  added_at: 2026-06-03T15:21:48.246391232Z
+  for_role: implementer
