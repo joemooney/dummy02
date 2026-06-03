@@ -1,0 +1,16 @@
+id: 019e8e15-ec61-78e3-981f-272f100bfa16
+spec_id: TASK-016
+title: Integration test running the compiled binary and checking stdout
+description: |-
+  Add an integration test (under `tests/`) that spawns the compiled binary and asserts on its stdout.
+
+  ## Acceptance
+  - `cargo test` runs the integration test
+  - Test asserts default output is `Hello, world!\n`
+status: Approved
+priority: Medium
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:21.985024572Z
+modified_at: 2026-06-03T15:24:21.985024572Z
+req_type: Task
