@@ -1,0 +1,16 @@
+id: 019e8e15-be2c-7682-b55a-725581515acf
+spec_id: TASK-009
+title: Accept --name CLI argument for personalized greeting
+description: |-
+  The program should accept an optional `--name <value>` argument. When provided, it prints `Hello, <name>!` instead of `Hello, world!`.
+
+  ## Acceptance
+  - `cargo run -- --name Joe` prints `Hello, Joe!`
+  - Omitting `--name` falls back to `Hello, world!`
+status: Approved
+priority: Medium
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:10.156142484Z
+modified_at: 2026-06-03T15:24:10.156142484Z
+req_type: Task
