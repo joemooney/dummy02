@@ -1,0 +1,17 @@
+id: 019e8e15-c1cd-7bf0-991d-a7c49db7fc71
+spec_id: TASK-010
+title: Read greeting name from HELLO_NAME environment variable
+description: |-
+  Fall back to the `HELLO_NAME` env var when `--name` is not supplied on the CLI.
+
+  ## Acceptance
+  - `HELLO_NAME=Joe cargo run` prints `Hello, Joe!`
+  - CLI `--name` takes precedence over the env var
+  - Neither set → `Hello, world!`
+status: Approved
+priority: Medium
+owner: ''
+feature: Uncategorized
+created_at: 2026-06-03T15:24:11.085322726Z
+modified_at: 2026-06-03T15:24:11.085322726Z
+req_type: Task
